@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1048623787252",
+    "firebase_url": "https://campusconnect-ngl-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "campusconnect-ngl",
+    "storage_bucket": "campusconnect-ngl.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048623787252:android:0e8d6c2e2d63f3fe0e42a1",
+        "android_client_info": {
+          "package_name": "com.example.campusconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL4fbDbaAuyAwHiVahbcDzZ55PvR3rdJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
